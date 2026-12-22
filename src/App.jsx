@@ -9,6 +9,7 @@ export default function App() {
     <div>
       <Navabar/>
       {/* <AddDoctor/> */}
+      {/* doctors logic */}
       <Patients/>
       {/* <DoctorCard name="ram" age="35" gender="male"  specialization="heart" />
       <DoctorCard name="sam" age="25" gender="male"  specialization="brain"/>
